@@ -4,7 +4,7 @@ FROM caddy:2-alpine
 # Copy your static site files (HTML + PDF) into Caddy's default web root
 COPY index.html /usr/share/caddy/index.html
 COPY assets /usr/share/caddy/assets
-COPY rahullore_OP.pdf /usr/share/caddy/rahullore_OP.pdf
+COPY rahullore_resume.pdf /usr/share/caddy/rahullore_resume.pdf
 COPY rahullore_CL.pdf /usr/share/caddy/rahullore_CL.pdf
 COPY rahul.jpeg /usr/share/caddy/rahul.jpeg
 

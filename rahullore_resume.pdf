@@ -1,0 +1,380 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [13 0 R 17 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Title (Rahul Lore - Senior Software Architect \227 Healthcare Platforms, Distributed Systems & Applied AI) /Author (Rahul Lore) /Keywords (Distributed Systems, Event-Driven Architecture, Cloud-Native Architecture, Vertical Slice Architecture, High Availability & Failover, Edge Computing & IoT, Legacy System Modernization, Architecture Reviews, Resiliency & Observability, Model Context Protocol \(MCP\), Claude, Microsoft Semantic Kernel, OpenAI API \(Chat & Embeddings\), RAG, Semantic Search, Natural-Language SQL Copilot, Deterministic + LLM Hybrid Systems, C#, .NET 9 / .NET, ASP.NET Core, EF Core 9, Python, FastAPI, Apache Kafka, SignalR, RESTful APIs, Background Services, Multithreading \(TPL\), Microsoft Azure, Azure Pipelines, Docker, Kubernetes, GitHub Actions, Caddy Reverse Proxy, Linux, Keepalived \(Virtual IPs\), Seq, Serilog, PowerShell, SQL Server, Entity Framework Core, SQLite, NoSQL, Redis, SQL Query Optimization & Indexing, OpenBB, HL7 Integration, Medical Device Telemetry & Waveforms, Clinical Interoperability, Nuxt 3, Vue.js, Tailwind CSS, JavaScript, HTML5) /Creator (resume.json build.py) >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Length 8823 >>
+stream
+0.090 0.190 0.340 rg
+BT /F2 19.00 Tf 1 0 0 1 42.00 754.00 Tm (RAHUL LORE) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 10.20 Tf 1 0 0 1 42.00 738.00 Tm (Senior Software Architect \227 Healthcare Platforms, Distributed Systems & Applied AI) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 8.90 Tf 1 0 0 1 42.00 724.00 Tm (Cleveland, OH) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 8.90 Tf 1 0 0 1 99.87 724.00 Tm (  \225  ) Tj ET
+0.140 0.360 0.580 rg
+BT /F1 8.90 Tf 1 0 0 1 112.88 724.00 Tm (\(224\) 360-9447) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 8.90 Tf 1 0 0 1 173.73 724.00 Tm (  \225  ) Tj ET
+0.140 0.360 0.580 rg
+BT /F1 8.90 Tf 1 0 0 1 186.74 724.00 Tm (rahullore@gmail.com) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 8.90 Tf 1 0 0 1 270.94 724.00 Tm (  \225  ) Tj ET
+0.140 0.360 0.580 rg
+BT /F1 8.90 Tf 1 0 0 1 283.96 724.00 Tm (linkedin.com/in/rahullore) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 8.90 Tf 1 0 0 1 379.91 724.00 Tm (  \225  ) Tj ET
+0.140 0.360 0.580 rg
+BT /F1 8.90 Tf 1 0 0 1 392.92 724.00 Tm (github.com/rahullore) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 8.90 Tf 1 0 0 1 473.54 724.00 Tm (  \225  ) Tj ET
+0.140 0.360 0.580 rg
+BT /F1 8.90 Tf 1 0 0 1 486.55 724.00 Tm (rahullore.com) Tj ET
+0.800 0.840 0.880 RG
+0.75 w 42.00 715.50 m 570.00 715.50 l S
+0.090 0.190 0.340 rg
+BT /F2 9.80 Tf 1 0 0 1 42.00 705.00 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.090 0.190 0.340 RG
+0.85 w 42.00 701.50 m 570.00 701.50 l S
+0.120 0.140 0.160 rg
+BT /F1 9.40 Tf 1 0 0 1 42.00 689.50 Tm (Hands-on Senior Software Architect with 20+ years of software engineering experience and 10+ years architecting) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.40 Tf 1 0 0 1 42.00 676.50 Tm (mission-critical healthcare platforms, distributed telemetry systems, and cloud-native enterprise applications. Proven leader) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.40 Tf 1 0 0 1 42.00 663.50 Tm (guiding 10\22615 engineers and conducting architecture reviews across major clinical initiatives deployed in 20\22625 hospitals.) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.40 Tf 1 0 0 1 42.00 650.50 Tm (Combines legacy modernization, high-availability clinical edge computing, and practical Applied AI\227including company-wide) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.40 Tf 1 0 0 1 42.00 637.50 Tm (Claude MCP database tooling, Semantic Kernel, OpenAI, and deterministic hybrid workflows.) Tj ET
+0.090 0.190 0.340 rg
+BT /F2 9.80 Tf 1 0 0 1 42.00 615.50 Tm (TECHNICAL SKILLS) Tj ET
+0.090 0.190 0.340 RG
+0.85 w 42.00 612.00 m 570.00 612.00 l S
+0.090 0.190 0.340 rg
+BT /F2 9.20 Tf 1 0 0 1 42.00 600.00 Tm (Architecture & Systems: ) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.20 Tf 1 0 0 1 151.41 600.00 Tm (Distributed Systems, Event-Driven Architecture, Cloud-Native Architecture, Vertical Slice Architecture,) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.20 Tf 1 0 0 1 42.00 587.50 Tm (High Availability & Failover, Edge Computing & IoT, Legacy System Modernization, Architecture Reviews, Resiliency &) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.20 Tf 1 0 0 1 42.00 575.00 Tm (Observability) Tj ET
+0.090 0.190 0.340 rg
+BT /F2 9.20 Tf 1 0 0 1 42.00 560.90 Tm (Applied AI & Intelligent Systems: ) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.20 Tf 1 0 0 1 188.72 560.90 Tm (Model Context Protocol \(MCP\), Claude, Microsoft Semantic Kernel, OpenAI API \(Chat &) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.20 Tf 1 0 0 1 42.00 548.40 Tm (Embeddings\), RAG, Semantic Search, Natural-Language SQL Copilot, Deterministic + LLM Hybrid Systems) Tj ET
+0.090 0.190 0.340 rg
+BT /F2 9.20 Tf 1 0 0 1 42.00 534.30 Tm (Backend & Messaging: ) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.20 Tf 1 0 0 1 145.27 534.30 Tm (C#, .NET 9 / .NET, ASP.NET Core, EF Core 9, Python, FastAPI, Apache Kafka, SignalR, RESTful APIs,) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.20 Tf 1 0 0 1 42.00 521.80 Tm (Background Services, Multithreading \(TPL\)) Tj ET
+0.090 0.190 0.340 rg
+BT /F2 9.20 Tf 1 0 0 1 42.00 507.70 Tm (Cloud, DevOps & Infrastructure: ) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.20 Tf 1 0 0 1 185.13 507.70 Tm (Microsoft Azure, Azure Pipelines, Docker, Kubernetes, GitHub Actions, Caddy Reverse Proxy,) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.20 Tf 1 0 0 1 42.00 495.20 Tm (Linux, Keepalived \(Virtual IPs\), Seq, Serilog, PowerShell) Tj ET
+0.090 0.190 0.340 rg
+BT /F2 9.20 Tf 1 0 0 1 42.00 481.10 Tm (Data & Caching: ) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.20 Tf 1 0 0 1 115.61 481.10 Tm (SQL Server, Entity Framework Core, SQLite, NoSQL, Redis, SQL Query Optimization & Indexing, OpenBB) Tj ET
+0.090 0.190 0.340 rg
+BT /F2 9.20 Tf 1 0 0 1 42.00 467.00 Tm (Healthcare Domain & Frontend: ) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.20 Tf 1 0 0 1 182.58 467.00 Tm (HL7 Integration, Medical Device Telemetry & Waveforms, Clinical Interoperability, Nuxt 3,) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.20 Tf 1 0 0 1 42.00 454.50 Tm (Vue.js, Tailwind CSS, JavaScript, HTML5) Tj ET
+0.090 0.190 0.340 rg
+BT /F2 9.80 Tf 1 0 0 1 42.00 432.90 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.090 0.190 0.340 RG
+0.85 w 42.00 429.40 m 570.00 429.40 l S
+0.090 0.190 0.340 rg
+BT /F2 9.90 Tf 1 0 0 1 42.00 417.40 Tm (Software Architect  |  Talis Clinical LLC) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 9.10 Tf 1 0 0 1 225.77 417.40 Tm (  \227  Streetsboro, OH) Tj ET
+0.360 0.400 0.450 rg
+BT /F2 9.10 Tf 1 0 0 1 486.04 417.40 Tm (Aug 2016 \226 Present) Tj ET
+0.360 0.400 0.450 rg
+BT /F3 9.00 Tf 1 0 0 1 42.00 404.60 Tm (Lead software architect guiding 10\22615 engineers and conducting architecture reviews for all major clinical telemetry, cloud) Tj ET
+0.360 0.400 0.450 rg
+BT /F3 9.00 Tf 1 0 0 1 42.00 392.40 Tm (modernization, edge failover, and internal AI initiatives across 20\22625 hospitals.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 377.40 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 377.40 Tm (Architected real-time, event-driven clinical telemetry platforms using Apache Kafka and SignalR deployed across 20\22625) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 364.70 Tm (hospitals \(~20\22630 clinical rooms per hospital\), delivering live patient vitals and waveforms to desktop, tablet, and mobile apps) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 352.00 Tm (in under 8 seconds.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 337.20 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 337.20 Tm (Built a company-wide Claude Model Context Protocol \(MCP\) server enabling non-SQL teams to query enterprise databases) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 324.50 Tm (safely via natural language, accelerating customer support investigation and ticket resolution.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 309.70 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 309.70 Tm (Architected and deployed a lightweight, high-availability clinical edge platform on Linux/Raspberry Pi using Docker, Nuxt,) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 297.00 Tm (ASP.NET Core APIs, and Keepalived Virtual IP failover with rolling local data windows to stream bedside vitals into HL7) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 284.30 Tm (hospital feeds.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 269.50 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 269.50 Tm (Led modernization of legacy healthcare applications into containerized, cloud-native, event-driven services \(Docker, ASP.NET) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 256.80 Tm (Core\) and drove Azure cloud optimization initiatives that reduced Azure spend by ~20%.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 242.00 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 242.00 Tm (Built containerized Azure Pipelines + Docker CI/CD workflows for zero-touch healthcare/IoT deployments and created a local) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 229.30 Tm (developer setup/deployment tool that provisions local environments in ~1 minute.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 214.50 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 214.50 Tm (Implemented centralized structured logging and observability with Seq and Serilog, streamlining production monitoring,) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 201.80 Tm (incident triage, and root-cause analysis across distributed hospital environments.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 187.00 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 187.00 Tm (Guided 10\22615 engineers and led formal architecture reviews for all major projects, setting standards for scalability, resiliency) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 174.30 Tm (engineering, healthcare interoperability, and AI-driven automation.) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 8.20 Tf 1 0 0 1 476.70 24.00 Tm (Rahul Lore  |  Page 1 of 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [112.88 722.00 173.73 732.90] /Border [0 0 0] /A << /S /URI /URI (tel:2243609447) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [186.74 722.00 270.94 732.90] /Border [0 0 0] /A << /S /URI /URI (mailto:rahullore@gmail.com) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [283.96 722.00 379.91 732.90] /Border [0 0 0] /A << /S /URI /URI (https://linkedin.com/in/rahullore) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [392.92 722.00 473.54 732.90] /Border [0 0 0] /A << /S /URI /URI (https://github.com/rahullore) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [486.55 722.00 540.46 732.90] /Border [0 0 0] /A << /S /URI /URI (https://rahullore.com) >> >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R /Annots [8 0 R 9 0 R 10 0 R 11 0 R 12 0 R] >>
+endobj
+14 0 obj
+<< /Length 9268 >>
+stream
+0.090 0.190 0.340 rg
+BT /F2 9.90 Tf 1 0 0 1 42.00 754.00 Tm (Solution Architect  |  CitiusTech Inc.) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 9.10 Tf 1 0 0 1 211.46 754.00 Tm (  \227  Princeton, NJ) Tj ET
+0.360 0.400 0.450 rg
+BT /F2 9.10 Tf 1 0 0 1 478.96 754.00 Tm (Aug 2012 \226 Aug 2016) Tj ET
+0.360 0.400 0.450 rg
+BT /F3 9.00 Tf 1 0 0 1 42.00 741.20 Tm (Delivered enterprise healthcare architecture, legacy platform modernization, and cross-team technical leadership across major) Tj ET
+0.360 0.400 0.450 rg
+BT /F3 9.00 Tf 1 0 0 1 42.00 729.00 Tm (clinical client engagements.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.20 Tf 1 0 0 1 42.00 712.50 Tm (Client Engagement: GE Healthcare) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 700.10 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 700.10 Tm (Led architectural migration of a mission-critical anesthesia platform from VB 6.0 to .NET, preserving architectural integrity and) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 687.50 Tm (achieving minimal post-transition defect rates.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 672.90 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 672.90 Tm (Engineered an Awesomium wrapper in .NET to embed modern HTML5 UIs inside legacy VB 6.0 applications, enabling) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 660.30 Tm (phased modernization without halting releases; aligned architecture and Definition of Done \(DoD\) standards across multiple) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 647.70 Tm (Scrum teams.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.20 Tf 1 0 0 1 42.00 631.60 Tm (Client Engagement: HomeCare Homebase) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 619.20 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 619.20 Tm (Directed design and delivery of a core WinForms healthcare module using C#, the MVP pattern, and a multithreaded Task) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 606.60 Tm (Parallel Library \(TPL\) UI architecture to improve responsiveness and maintainability.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 592.00 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 592.00 Tm (Mentored 15 junior developers through hands-on architectural coaching to boost delivery quality; built a .NET mobile client) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 579.40 Tm (simulator to streamline load and security testing.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.20 Tf 1 0 0 1 42.00 563.30 Tm (Client Engagement: VillageHealth \(DaVita\)) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 550.90 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 550.90 Tm (Spearheaded modernization from Silverlight to AngularJS, translating complex MVVM patterns into modular JavaScript and) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 538.30 Tm (building secure ASP.NET Web API RESTful services.) Tj ET
+0.090 0.190 0.340 rg
+BT /F2 9.90 Tf 1 0 0 1 42.00 519.20 Tm (Senior Consultant  |  Capgemini) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 9.10 Tf 1 0 0 1 191.65 519.20 Tm (  \227  Mumbai, India) Tj ET
+0.360 0.400 0.450 rg
+BT /F2 9.10 Tf 1 0 0 1 478.96 519.20 Tm (Aug 2010 \226 Aug 2012) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 506.40 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 506.40 Tm (Architected a reusable .NET job execution framework to streamline enterprise deployments and improve continuous system) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 493.70 Tm (availability across large-scale IT environments.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 478.90 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 478.90 Tm (Resolved application performance bottlenecks via SQL Server query optimization, strategic indexing, custom ASP.NET) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 466.20 Tm (controls, and a reusable .NET local caching framework.) Tj ET
+0.090 0.190 0.340 rg
+BT /F2 9.90 Tf 1 0 0 1 42.00 446.90 Tm (Analyst  |  Bank of America Merrill Lynch) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 9.10 Tf 1 0 0 1 234.03 446.90 Tm (  \227  Mumbai, India) Tj ET
+0.360 0.400 0.450 rg
+BT /F2 9.10 Tf 1 0 0 1 483.50 446.90 Tm (May 2007 \226 Jul 2010) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 434.10 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 434.10 Tm (Engineered pluggable .NET bulk-processing components using Generics and multithreading, plus a custom caching layer and) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 421.40 Tm (reusable data-access controls for the CARTS database.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 406.60 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 406.60 Tm (Implemented a .NET deployment job framework and NUnit TDD practices to sustain integration reliability across an) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 393.90 Tm (international user base with regional business rules.) Tj ET
+0.090 0.190 0.340 rg
+BT /F2 9.80 Tf 1 0 0 1 42.00 373.10 Tm (PERSONAL AI & ARCHITECTURE PROJECTS) Tj ET
+0.090 0.190 0.340 RG
+0.85 w 42.00 369.60 m 570.00 369.60 l S
+0.090 0.190 0.340 rg
+BT /F2 9.70 Tf 1 0 0 1 42.00 357.60 Tm (Customer Orders AI Platform) Tj ET
+0.140 0.360 0.580 rg
+BT /F1 8.90 Tf 1 0 0 1 483.94 357.60 Tm (rahullore.com/demo1/) Tj ET
+0.360 0.400 0.450 rg
+BT /F3 8.80 Tf 1 0 0 1 42.00 345.20 Tm (Stack: .NET 9.0, EF Core 9, Semantic Kernel, OpenAI \(Chat & Embeddings\), Nuxt 3, Tailwind CSS, Docker, GitHub Actions, Caddy) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 330.80 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 330.80 Tm (Problem & Architecture: Built a production-grade reference app \(.NET 9.0 vertical slice architecture, code-first EF Core 9) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 318.20 Tm (migrations, Nuxt 3\) to demonstrate integrating non-deterministic LLMs \(Semantic Kernel, OpenAI chat completions,) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 305.60 Tm (embeddings, semantic search, and a natural-language SQL Copilot\) strictly bounded by deterministic domain logic.) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 291.00 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 291.00 Tm (Delivery & Proof: Containerized end-to-end with Docker and automated GitHub Actions CI/CD to a personal Linux VPS behind) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 278.40 Tm (a Caddy reverse proxy with automatic HTTPS\227live and verifiable at rahullore.com/demo1/.) Tj ET
+0.090 0.190 0.340 rg
+BT /F2 9.70 Tf 1 0 0 1 42.00 263.80 Tm (Auditable Stock Research & Quantitative Workflow Platform) Tj ET
+0.140 0.360 0.580 rg
+BT /F1 8.90 Tf 1 0 0 1 488.40 263.80 Tm (stocks.rahullore.com) Tj ET
+0.360 0.400 0.450 rg
+BT /F3 8.80 Tf 1 0 0 1 42.00 251.40 Tm (Stack: Python, FastAPI, OpenBB, SQLite, Async Background Tasks, CLI + Web Dashboard, Optional GPT Commentary) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 237.00 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 237.00 Tm (Problem & Architecture: Designed an auditable equity research platform to avoid black-box AI hallucination\227pairing OpenBB) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 224.40 Tm (market data with deterministic quantitative screening, SQLite payload/report caching, and full provenance tracking \(sources,) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 211.80 Tm (fetch timestamps, reporting periods, and historical price dates\).) Tj ET
+0.140 0.360 0.580 rg
+BT /F2 9.25 Tf 1 0 0 1 44.00 197.20 Tm (\225) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 197.20 Tm (Delivery & Proof: Unified shared research and persistence contracts across a Python CLI and an authenticated FastAPI) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 184.60 Tm (dashboard with bounded async refresh jobs and optional GPT commentary\227deployed on a personal VPS at) Tj ET
+0.120 0.140 0.160 rg
+BT /F1 9.25 Tf 1 0 0 1 54.00 172.00 Tm (stocks.rahullore.com.) Tj ET
+0.090 0.190 0.340 rg
+BT /F2 9.80 Tf 1 0 0 1 42.00 151.40 Tm (EDUCATION) Tj ET
+0.090 0.190 0.340 RG
+0.85 w 42.00 147.90 m 570.00 147.90 l S
+0.120 0.140 0.160 rg
+BT /F2 9.30 Tf 1 0 0 1 42.00 135.90 Tm (Master of Computer Applications \(MCA\)) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 9.20 Tf 1 0 0 1 218.19 135.90 Tm (  \227  University of Mumbai, Mumbai, India) Tj ET
+0.360 0.400 0.450 rg
+BT /F2 9.10 Tf 1 0 0 1 549.76 135.90 Tm (2005) Tj ET
+0.120 0.140 0.160 rg
+BT /F2 9.30 Tf 1 0 0 1 42.00 122.40 Tm (Bachelor of Computer Science) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 9.20 Tf 1 0 0 1 177.40 122.40 Tm (  \227  University of Mumbai, Mumbai, India) Tj ET
+0.360 0.400 0.450 rg
+BT /F2 9.10 Tf 1 0 0 1 549.76 122.40 Tm (2002) Tj ET
+0.090 0.190 0.340 rg
+BT /F2 9.80 Tf 1 0 0 1 42.00 102.90 Tm (WORK AUTHORIZATION) Tj ET
+0.090 0.190 0.340 RG
+0.85 w 42.00 99.40 m 570.00 99.40 l S
+0.120 0.140 0.160 rg
+BT /F1 9.30 Tf 1 0 0 1 42.00 87.40 Tm (H-1B Visa \(Valid through Aug 2028\)  \225  Approved I-140) Tj ET
+0.360 0.400 0.450 rg
+BT /F1 8.20 Tf 1 0 0 1 476.70 24.00 Tm (Rahul Lore  |  Page 2 of 2) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [483.94 355.60 570.00 366.50] /Border [0 0 0] /A << /S /URI /URI (https://rahullore.com/demo1/) >> >>
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Link /Rect [488.40 261.80 570.00 272.70] /Border [0 0 0] /A << /S /URI /URI (https://stocks.rahullore.com) >> >>
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 14 0 R /Annots [15 0 R 16 0 R] >>
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000129 00000 n 
+0000001272 00000 n 
+0000001369 00000 n 
+0000001471 00000 n 
+0000001576 00000 n 
+0000010450 00000 n 
+0000010590 00000 n 
+0000010742 00000 n 
+0000010902 00000 n 
+0000011057 00000 n 
+0000011205 00000 n 
+0000011395 00000 n 
+0000020715 00000 n 
+0000020870 00000 n 
+0000021025 00000 n 
+trailer
+<< /Size 18 /Root 1 0 R /Info 3 0 R >>
+startxref
+21197
+%%EOF

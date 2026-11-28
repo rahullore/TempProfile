@@ -49,7 +49,7 @@ This repository is a static Caddy-served site. Before opening a PR:
 The workflow at `.github/workflows/ci-deploy.yml` runs on pushes to `main`. It:
 
 1. Checks out the repository.
-2. Copies `index.html`, `rahul.jpeg`, `rahullore_CL.pdf`, and `rahullore_OP.pdf` to `/var/www/rahullore/` through the configured SSH secrets.
+2. Copies `index.html`, `rahul.jpeg`, `rahullore_CL.pdf`, and `rahullore_resume.pdf` to `/var/www/rahullore/` through the configured SSH secrets.
 3. Fixes Caddy-readable permissions.
 4. Reloads Caddy with `systemctl reload caddy`.
 

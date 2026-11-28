@@ -24,7 +24,7 @@ jobs:
         host: ${{ secrets.VPS_HOST }}
         username: ${{ secrets.VPS_USER }}
         key: ${{ secrets.VPS_SSH_KEY }}
-        source: "index.html,assets,rahul.jpeg,rahullore_CL.pdf,rahullore_OP.pdf"
+        source: "index.html,assets,rahul.jpeg,rahullore_CL.pdf,rahullore_resume.pdf"
         target: "/var/www/rahullore/"
 
     - name: Fix permissions and reload Caddy

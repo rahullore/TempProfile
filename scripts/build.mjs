@@ -14,7 +14,7 @@ await mkdir(resolve(client, "assets"), { recursive: true });
 for (const asset of ["livedata.png", "mdilink.png", "customer-orders-live.png", "og.png", "stock-research-demo.mp4", "stock-research-poster.png", "stock-research-research.png"]) {
   await cp(resolve(root, "assets", asset), resolve(client, "assets", asset));
 }
-await cp(resolve(root, "rahullore_OP.pdf"), resolve(client, "rahullore_OP.pdf"));
+await cp(resolve(root, "rahullore_resume.pdf"), resolve(client, "rahullore_resume.pdf"));
 await writeFile(resolve(client, "index.html"), await readFile(resolve(root, "index.html")));
 
 await writeFile(
